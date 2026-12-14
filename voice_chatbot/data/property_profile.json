@@ -1,0 +1,28 @@
+{
+  "property_name": "Short-Term Letting Property",
+  "address_short": "London, UK",
+  "check_in_time": "3:00 PM",
+  "check_out_time": "11:00 AM",
+  "wifi_name": "DEMO_WIFI",
+  "wifi_password": "DEMO_PASSWORD_123",
+  "house_rules": [
+    "No smoking indoors",
+    "Quiet hours after 10 PM",
+    "No parties or events",
+    "Only registered guests are allowed"
+  ],
+  "amenities": [
+    "Wi-Fi",
+    "Heating",
+    "Towels",
+    "Kitchen essentials",
+    "Washing machine"
+  ],
+  "check_in_instructions": "Use the keybox next to the main door. The access code is 2580. Please close the keybox after taking the key.",
+  "parking_info": "Street parking may be available nearby. Please check local signs and restrictions.",
+  "emergency_info": "For emergencies call 999. For urgent property issues, message the host via the platform.",
+  "smoking_allowed": false,
+  "pets_allowed": false,
+  "parties_allowed": false,
+  "quiet_hours": "10:00 PM to 8:00 AM"
+}

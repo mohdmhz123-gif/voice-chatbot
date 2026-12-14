@@ -1,0 +1,181 @@
+{
+  "intents": [
+    {
+      "name": "CHECK_IN",
+      "examples": [
+        "what time is check in",
+        "when can i check in",
+        "check in time",
+        "arrival time",
+        "what time can i arrive",
+        "can i check in early",
+        "early check in possible",
+        "can i come earlier",
+        "is early check in available"
+      ],
+      "responses": [
+        "Check-in is from {check_in_time}. If you need an earlier check-in, I can check availability.",
+        "You can check in from {check_in_time}. Let me know if you would like to request early check-in."
+      ]
+    },
+    {
+      "name": "CHECK_OUT",
+      "examples": [
+        "what time is check out",
+        "when do i need to leave",
+        "checkout time",
+        "what time should i leave",
+        "late check out possible",
+        "can i check out late"
+      ],
+      "responses": [
+        "Check-out is by {check_out_time}. If you need a late check-out, I can check availability.",
+        "You should check out by {check_out_time}. Let me know if you want to request a later time."
+      ]
+    },
+    {
+      "name": "CHECK_IN_INSTRUCTIONS",
+      "examples": [
+        "how do i enter",
+        "how do i get in",
+        "how to enter the property",
+        "check in instructions",
+        "entry instructions",
+        "where is the key",
+        "what is the keybox code",
+        "door access",
+        "access code",
+        "how do i unlock the door"
+      ],
+      "responses": [
+        "Check-in instructions: {check_in_instructions}"
+      ]
+    },
+    {
+      "name": "WIFI",
+      "examples": [
+        "wifi password",
+        "what is the wifi",
+        "internet details",
+        "wifi name",
+        "network password",
+        "how do i connect to wifi"
+      ],
+      "responses": [
+        "The Wi-Fi name is {wifi_name} and the password is {wifi_password}.",
+        "You can connect using Wi-Fi name {wifi_name} and password {wifi_password}."
+      ]
+    },
+    {
+      "name": "HOUSE_RULES",
+      "examples": [
+        "what are the house rules",
+        "rules of the house",
+        "can i smoke",
+        "is smoking allowed",
+        "can i bring guests",
+        "party allowed",
+        "any restrictions"
+      ],
+      "responses": [
+        "Here are the house rules: {house_rules}.",
+        "House rules include: {house_rules}."
+      ]
+    },
+    {
+      "name": "AMENITIES",
+      "examples": [
+        "what amenities are available",
+        "what do you provide",
+        "is there a washing machine",
+        "do you have towels",
+        "is there heating",
+        "kitchen available",
+        "what facilities do you have"
+      ],
+      "responses": [
+        "Available amenities include: {amenities}.",
+        "The property includes: {amenities}."
+      ]
+    },
+    {
+      "name": "PARKING",
+      "examples": [
+        "is parking available",
+        "where can i park",
+        "parking details",
+        "car park available",
+        "can i park my car"
+      ],
+      "responses": [
+        "Parking information: {parking_info}.",
+        "Here are the parking details: {parking_info}."
+      ]
+    },
+    {
+      "name": "ADDRESS_DIRECTIONS",
+      "examples": [
+        "what is the address",
+        "where is the property",
+        "location of the property",
+        "how do i get there",
+        "directions to the property"
+      ],
+      "responses": [
+        "The property is located at {address_short}.",
+        "Here is the address: {address_short}."
+      ]
+    },
+    {
+      "name": "EMERGENCY",
+      "examples": [
+        "emergency help",
+        "who do i call in emergency",
+        "urgent issue",
+        "gas leak",
+        "fire emergency",
+        "need help urgently"
+      ],
+      "responses": [
+        "For emergencies, please contact {emergency_contact}. If it is urgent, call local emergency services immediately.",
+        "Emergency contact: {emergency_contact}. Please call emergency services if needed."
+      ]
+    },
+    {
+      "name": "GUEST_COUNT",
+      "examples": [
+        "how many guests",
+        "number of guests",
+        "guest count",
+        "how many people are staying"
+      ],
+      "responses": [
+        "Can you confirm how many guests will be staying?"
+      ]
+    },
+    {
+      "name": "CONFIRMATION",
+      "examples": [
+        "yes",
+        "no",
+        "ok",
+        "okay",
+        "thanks",
+        "thank you",
+        "no thanks",
+        "all good"
+      ],
+      "responses": [
+        "No problem. If you need anything else, just let me know!",
+        "Glad I could help. Let me know if you need anything else."
+      ]
+    },
+    {
+      "name": "UNKNOWN",
+      "examples": [],
+      "responses": [
+        "Sorry, I didn’t fully understand that. Can you rephrase it or tell me what you need help with (check-in, Wi-Fi, rules, address, amenities, parking)?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Core NLP
+sentence-transformers
+torch
+numpy
+
+# Speech-to-Text
+openai-whisper
+
+# Text-to-Speech
+google-cloud-texttospeech
+google-auth
+
+# Environment variables
+python-dotenv
+
+# Audio recording
+sounddevice
+scipy
+
+# Utilities
+tqdm

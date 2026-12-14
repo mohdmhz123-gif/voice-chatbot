@@ -1,0 +1,64 @@
+[
+  {
+    "id": "T01",
+    "input": "what time is check in",
+    "expected_intent": "CHECK_IN"
+  },
+  {
+    "id": "T02",
+    "input": "can i check in early",
+    "expected_intent": "CHECK_IN"
+  },
+  {
+    "id": "T03",
+    "input": "what time is check out",
+    "expected_intent": "CHECK_OUT"
+  },
+  {
+    "id": "T04",
+    "input": "what is the wifi password",
+    "expected_intent": "WIFI"
+  },
+  {
+    "id": "T05",
+    "input": "do you have parking",
+    "expected_intent": "PARKING"
+  },
+  {
+    "id": "T06",
+    "input": "is smoking allowed",
+    "expected_intent": "HOUSE_RULES"
+  },
+  {
+    "id": "T07",
+    "input": "what are the house rules",
+    "expected_intent": "HOUSE_RULES"
+  },
+  {
+    "id": "T08",
+    "input": "what amenities are available",
+    "expected_intent": "AMENITIES"
+  },
+  {
+    "id": "T09",
+    "input": "do you have a washing machine",
+    "expected_intent": "AMENITIES"
+  },
+  {
+    "id": "T10",
+    "input": "how many guests can stay",
+    "expected_intent": "GUEST_COUNT"
+  },
+  {
+    
+  "id": "T11",
+  "input": "booking is for 3 guests",
+  "expected_intent": "GUEST_COUNT"
+
+  },
+  {
+    "id": "T12",
+    "input": "what is the weather today",
+    "expected_intent": "UNKNOWN"
+  }
+]

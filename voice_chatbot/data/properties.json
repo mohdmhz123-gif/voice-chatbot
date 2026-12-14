@@ -1,0 +1,69 @@
+{
+  "properties": [
+    {
+      "name": "City Centre Apartment",
+      "check_in_time": "3:00 PM",
+      "check_out_time": "11:00 AM",
+      "wifi_name": "CITY_WIFI",
+      "wifi_password": "CITY12345",
+      "house_rules": "No smoking indoors; Quiet hours after 10 PM; No parties",
+      "amenities": "Wi-Fi, washing machine, kitchen, heating",
+      "parking_info": "Paid parking nearby",
+      "address_short": "Manchester City Centre",
+      "emergency_contact": "+44 1111 222222",
+      "check_in_instructions": "Use keybox with code 1234"
+    },
+    {
+      "name": "Luxury Villa",
+      "check_in_time": "2:00 PM",
+      "check_out_time": "10:00 AM",
+      "wifi_name": "VILLA_WIFI",
+      "wifi_password": "VILLA999",
+      "house_rules": "Smoking allowed outdoors; No loud parties after midnight",
+      "amenities": "Pool, Wi-Fi, gym, garden, parking",
+      "parking_info": "Private driveway parking",
+      "address_short": "Cheshire",
+      "emergency_contact": "+44 2222 333333",
+      "check_in_instructions": "Reception desk check-in"
+    },
+    {
+      "name": "Budget Studio",
+      "check_in_time": "4:00 PM",
+      "check_out_time": "11:00 AM",
+      "wifi_name": "STUDIO_WIFI",
+      "wifi_password": "BUDGET123",
+      "house_rules": "No smoking; No pets; Quiet after 9 PM",
+      "amenities": "Wi-Fi, microwave, small kitchen",
+      "parking_info": "No parking available",
+      "address_short": "Salford",
+      "emergency_contact": "+44 3333 444444",
+      "check_in_instructions": "Self check-in via lockbox"
+    },
+    {
+      "name": "Family House",
+      "check_in_time": "3:30 PM",
+      "check_out_time": "11:30 AM",
+      "wifi_name": "FAMILY_WIFI",
+      "wifi_password": "FAMILY456",
+      "house_rules": "No smoking; Pets allowed; Suitable for families",
+      "amenities": "Wi-Fi, washing machine, garden, parking",
+      "parking_info": "Free driveway parking",
+      "address_short": "Leeds",
+      "emergency_contact": "+44 4444 555555",
+      "check_in_instructions": "Meet host at property"
+    },
+    {
+      "name": "Modern Flat",
+      "check_in_time": "3:00 PM",
+      "check_out_time": "10:30 AM",
+      "wifi_name": "MODERN_WIFI",
+      "wifi_password": "MODERN789",
+      "house_rules": "No smoking; No parties; Quiet hours enforced",
+      "amenities": "Wi-Fi, smart TV, kitchen, heating",
+      "parking_info": "Street parking available",
+      "address_short": "Birmingham",
+      "emergency_contact": "+44 5555 666666",
+      "check_in_instructions": "Digital keypad entry"
+    }
+  ]
+}
