@@ -51,7 +51,7 @@ python -m src.evaluate                             # evaluation
 ```
 
 ## Evaluation
-On 12 predefined test scenarios the project report records:
+Results of `python -m src.evaluate` on 12 predefined test scenarios:
 
 | Measure | Result |
 |---|---|

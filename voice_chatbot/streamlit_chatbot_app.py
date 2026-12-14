@@ -181,7 +181,7 @@ with m2:
         <div class="metric-card">
             <h4>Evaluation</h4>
             <p><strong>Accuracy:</strong> 100%</p>
-            <p><strong>Average confidence:</strong> 0.841</p>
+            <p><strong>Average confidence:</strong> 0.873</p>
             <p><strong>UNKNOWN handling:</strong> 100%</p>
         </div>
         """,
